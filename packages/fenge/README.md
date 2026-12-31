@@ -168,6 +168,7 @@ Config `tsconfig.json` file in your project root.
 
 ```json
 {
+  // For both environments, install @types/node and @types/web and use `fenge/tsconfig/node-and-web`.
   // If the project is for web, you may need to change `fenge/tsconfig/node` to `fenge/tsconfig/web`.
   "extends": ["fenge/tsconfig", "fenge/tsconfig/node"]
 }
